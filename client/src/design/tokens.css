@@ -1,0 +1,76 @@
+/* Tokens de Delivery Royale. Ver docs/diseno.md */
+:root {
+  --asfalto: #1e2433;
+  --asfalto-2: #2b3346;
+  --asfalto-3: #5a6378;
+  --niebla: #8a93a6;
+  --linea: #dfe3ec;
+  --papel: #f5f6fa;
+  --blanco: #ffffff;
+
+  --royal: #2638d9;
+  --royal-oscuro: #1a28a8;
+  --royal-suave: #e8ebfd;
+  --corona: #f0a30a;
+  --corona-suave: #fff4d9;
+  --menta: #0e9f6e;
+  --menta-suave: #e0f5ec;
+  --menta-fuerte: #08704e;   /* fondo con texto blanco: contraste 6:1 (AA) */
+  --chile: #d63a2f;
+  --chile-suave: #fde8e6;
+  --ambar: #8f5600;          /* texto sobre --ambar-suave y fondo con texto blanco: ≥ 5.8:1 (AA) */
+  --ambar-suave: #fff1dc;
+
+  --fondo: var(--papel);
+  --superficie: var(--blanco);
+  --texto: var(--asfalto);
+  --texto-suave: var(--asfalto-3);
+
+  --f-titulo: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --f-texto: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, sans-serif;
+
+  /* Escala tipográfica (razón ~1.25) */
+  --t-xs: 0.8rem;
+  --t-s: 0.9rem;
+  --t-m: 1rem;
+  --t-l: 1.25rem;
+  --t-xl: 1.563rem;
+  --t-2xl: 1.953rem;
+  --t-3xl: 2.441rem;
+
+  /* El radio crece con la jerarquía: controles < paneles < hojas */
+  --r-control: 8px;
+  --r-panel: 14px;
+  --r-hoja: 22px;
+
+  --sombra-panel: 0 1px 2px rgb(30 36 51 / 6%), 0 4px 16px -8px rgb(30 36 51 / 12%);
+  --sombra-flotante: 0 12px 40px -12px rgb(30 36 51 / 35%);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--f-texto);
+  font-size: var(--t-m);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: var(--f-titulo); line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: var(--t-2xl); font-weight: 700; }
+h2 { font-size: var(--t-xl); font-weight: 650; }
+h3 { font-size: var(--t-l); font-weight: 600; }
+p { margin: 0; }
+a { color: var(--royal); }
+button, input, select, textarea { font: inherit; color: inherit; }
+img, svg { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--royal); outline-offset: 2px; border-radius: 4px; }
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "delivery-royale",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Un pedido. Varios repartidores. Un ganador.",
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "db:migrate": "node --env-file-if-exists=.env database/migrate.js",
+    "test": "npm test -w server",
+    "db:seed": "node --env-file-if-exists=.env database/seeds/dev.js",
+    "crear-admin": "node --env-file-if-exists=.env server/src/scripts/crear-admin.js",
+    "db:endurecer": "node --env-file-if-exists=.env database/migrate.js --endurecer",
+    "test:e2e": "playwright test",
+    "start": "node --env-file-if-exists=.env server/src/server.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "concurrently": "^10.0.7",
+    "mermaid": "^12.3.0",
+    "mysql2": "^3.24.6"
+  },
+  "overrides": {
+    "express-mysql-session": {
+      "mysql2": "^3.24.6"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

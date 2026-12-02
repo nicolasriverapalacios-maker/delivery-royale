@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+uploads/
+coverage/
+*.log
+.DS_Store
+uploads-test/
+test-results/
+e2e/reporte/
+playwright-report/
+docs/entrega/salida/
