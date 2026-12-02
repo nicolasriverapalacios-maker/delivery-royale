@@ -8,6 +8,16 @@ Aplicación web de logística para **negocios que ya tienen sus propios pedidos*
 
 Proyecto de la materia **Aplicaciones Web**.
 
+## Capturas
+
+| Negocio (escritorio) | Repartidor (móvil) | Cliente (móvil) |
+|---|---|---|
+| ![Tablero de despacho](docs/entrega/capturas/04-negocio-despacho.png) | ![Ofertas para el repartidor](docs/entrega/capturas/14-repartidor-ofertas.png) | ![Seguimiento del pedido](docs/entrega/capturas/22-cliente-en-camino.png) |
+
+Panel de administración: [resumen operativo](docs/entrega/capturas/25-admin-resumen.png). Las 34 pantallas están en [`docs/entrega/capturas`](docs/entrega/capturas).
+
+> Los datos de las capturas son ficticios.
+
 ## Qué incluye
 
 | Módulo | Para quién | Lo principal |
